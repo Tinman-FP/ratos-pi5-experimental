@@ -1,0 +1,19 @@
+# Generated RatOS/Raspberry Pi image artifacts
+*.img
+*.img.xz
+*.zip
+*.7z
+*.deb
+
+# Local build output
+work/
+output/
+debs/
+mnt/
+tmp/
+*.log
+*-verification.txt
+
+# macOS
+.DS_Store
+
